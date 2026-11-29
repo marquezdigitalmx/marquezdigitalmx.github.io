@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Public+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 
 <script type="application/ld+json">
 {
@@ -170,6 +170,25 @@
     </div>
   </div>
 
+
+  <!-- ============ FOTOGRAFÍA DE SET · LA HERENCIA ============ -->
+  <div class="wrap">
+    <div class="section-head reveal small-head">
+      <p class="eyebrow">Fotografía de set · TelevisaUnivisión</p>
+      <h2 class="h2">La Herencia<span class="h2-sub">Un legado de amor</span></h2>
+      <p class="lead">Fotógrafo de set en la telenovela de Las Estrellas, producida por Juan Osorio y Roy Rojas: retratos de elenco, foto fija en escena y detrás de cámaras.</p>
+    </div>
+    <div class="photo-grid" id="photoGrid">
+      <button class="ph land" data-full="media/herencia-claqueta.webp"><img src="media/herencia-claqueta.webp" alt="Claqueta de La Herencia durante una escena en el comedor del set" width="1600" height="1066" loading="lazy"></button>
+      <button class="ph port" data-full="media/herencia-retrato-sombrero.webp"><img src="media/herencia-retrato-sombrero.webp" alt="Retrato de actriz con sombrero y blusa de satín junto a una reja" width="1066" height="1600" loading="lazy"></button>
+      <button class="ph port" data-full="media/herencia-retrato-puerta.webp"><img src="media/herencia-retrato-puerta.webp" alt="Retrato de actor de traje recargado en una puerta roja" width="853" height="1280" loading="lazy"></button>
+      <button class="ph land" data-full="media/herencia-caballo.webp"><img src="media/herencia-caballo.webp" alt="Actriz con vestido de piel cincelada montando a caballo" width="1600" height="1066" loading="lazy"></button>
+      <button class="ph land" data-full="media/herencia-set-sala.webp"><img src="media/herencia-set-sala.webp" alt="Actor en el set mirando a cámara entre equipo de grabación" width="1600" height="1067" loading="lazy"></button>
+      <button class="ph wide" data-full="media/herencia-escenario.webp"><img src="media/herencia-escenario.webp" alt="Actriz cantando en el escenario con sombrero de lentejuelas, en blanco y negro" width="1600" height="1066" loading="lazy"></button>
+    </div>
+    <div class="tags reveal"><span>TelevisaUnivisión</span><span>Las Estrellas</span><span>Producción Juan Osorio</span><span>Rodaje 2021–2022</span></div>
+  </div>
+
   <div class="wrap">
     <div class="clients reveal">
       <p class="eyebrow">Marcas con las que hemos trabajado</p>
@@ -179,6 +198,7 @@
         <li>CodeGlider</li>
         <li>IMOX Café</li>
         <li>Valentia Restaurant</li>
+        <li>La Herencia · Las Estrellas</li>
         <li>El Ángel de Aurora</li>
       </ul>
     </div>
@@ -250,6 +270,12 @@
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.2-.5-.3z"/></svg>
 </a>
 
-<script src="script.js"></script>
+
+<dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+  <button class="lb-close" id="lbClose" aria-label="Cerrar">×</button>
+  <img id="lbImg" src="" alt="">
+</dialog>
+
+<script src="script.js?v=2"></script>
 </body>
 </html>

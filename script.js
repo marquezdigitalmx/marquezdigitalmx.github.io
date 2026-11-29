@@ -73,4 +73,19 @@
     if(v('f-message')) text+=` ${v('f-message')}`;
     window.open(`https://wa.me/525543192379?text=${encodeURIComponent(text)}`,'_blank','noopener');
   });
+
+  // Fotografía de set: aparición escalonada + lightbox
+  const phs=document.querySelectorAll('.ph');
+  if(reduce || !('IntersectionObserver' in window)){ phs.forEach(p=>p.classList.add('in')); }
+  else{
+    const po=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ const i=[...phs].indexOf(e.target); e.target.style.transitionDelay=(i%3)*0.1+'s'; e.target.classList.add('in'); po.unobserve(e.target);} }),{threshold:.15});
+    phs.forEach(p=>po.observe(p));
+  }
+  const lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg');
+  phs.forEach(p=>p.addEventListener('click',()=>{
+    const img=p.querySelector('img'); lbImg.src=p.dataset.full; lbImg.alt=img.alt;
+    if(lb.showModal) lb.showModal(); else window.open(p.dataset.full,'_blank');
+  }));
+  document.getElementById('lbClose').addEventListener('click',()=>lb.close());
+  lb.addEventListener('click',e=>{ if(e.target===lb) lb.close(); });
 })();
