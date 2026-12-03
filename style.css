@@ -249,3 +249,12 @@ a{color:inherit;text-decoration:none;}
 .snd:focus-visible{outline:2px solid var(--blanco);outline-offset:2px;}
 .vegas-tags{margin-top:20px;}
 .vegas-logo img{width:min(420px,70vw);}
+
+/* Valentia */
+.valentia-logo img{width:min(380px,66vw)}
+.photo-grid.val-grid{grid-template-columns:repeat(5,1fr);grid-auto-rows:auto;margin-top:24px}
+.val-grid .ph{aspect-ratio:4/5;grid-column:auto;grid-row:auto}
+@media (max-width:760px){
+  .photo-grid.val-grid{grid-template-columns:repeat(2,1fr)}
+  .val-grid .ph:last-child{grid-column:1/-1}
+}
