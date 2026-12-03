@@ -282,3 +282,6 @@ a{color:inherit;text-decoration:none;}
   .photo-grid.imox-designs{grid-template-columns:repeat(2,1fr);align-items:start}
   .imox-designs .ph.story{aspect-ratio:4/5}
 }
+
+/* Lend */
+.lend-logo img{width:min(460px,78vw)}
