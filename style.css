@@ -267,3 +267,18 @@ a{color:inherit;text-decoration:none;}
   .photo-grid.meson-grid{grid-template-columns:repeat(2,1fr)}
   .meson-grid .ph:last-child{grid-column:auto}
 }
+
+/* IMOX */
+.imox-logo img{width:min(300px,60vw)}
+.photo-grid.imox-photos{grid-template-columns:repeat(3,1fr)}
+.imox-photos .ph{aspect-ratio:3/4}
+.photo-grid.imox-designs{grid-template-columns:repeat(3,1fr) .72fr;grid-auto-rows:auto;align-items:end;margin-top:14px}
+.imox-designs .ph{aspect-ratio:4/5}
+.imox-designs .ph.story{aspect-ratio:9/16}
+@media (max-width:760px){
+  .photo-grid.imox-photos{grid-template-columns:repeat(2,1fr)}
+  .imox-photos .ph:first-child{grid-column:1/-1}
+  .imox-photos .ph:last-child{grid-column:auto}
+  .photo-grid.imox-designs{grid-template-columns:repeat(2,1fr);align-items:start}
+  .imox-designs .ph.story{aspect-ratio:4/5}
+}
