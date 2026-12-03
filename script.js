@@ -88,4 +88,12 @@
   }));
   document.getElementById('lbClose').addEventListener('click',()=>lb.close());
   lb.addEventListener('click',e=>{ if(e.target===lb) lb.close(); });
+
+  // Casino Vegas: activar / silenciar sonido (solo uno con sonido a la vez)
+  document.querySelectorAll('.snd').forEach(btn=>btn.addEventListener('click',()=>{
+    const v=btn.parentElement.querySelector('video');
+    const turnOn=v.muted;
+    document.querySelectorAll('.snd').forEach(b=>{ const o=b.parentElement.querySelector('video'); o.muted=true; b.classList.remove('unmuted'); b.setAttribute('aria-label','Activar sonido'); });
+    if(turnOn){ if(!v.src) v.src=v.dataset.src; v.muted=false; v.play().catch(()=>{}); btn.classList.add('unmuted'); btn.setAttribute('aria-label','Silenciar'); }
+  }));
 })();
