@@ -57,11 +57,14 @@
     reels.forEach(v=>ro.observe(v));
   } else reels.forEach(v=>v.src=v.dataset.src);
 
-  // Case video
-  const player=document.getElementById('player'), vid=document.getElementById('caseVideo'), btn=document.getElementById('playBtn');
-  btn.addEventListener('click',()=>{ vid.preload='auto'; vid.play(); });
-  vid.addEventListener('play',()=>player.classList.add('playing'));
-  vid.addEventListener('pause',()=>{ if(vid.currentTime===0) player.classList.remove('playing'); });
+  // Videos con botón de play (resumen 2026 y caso Lend): solo uno suena a la vez
+  const players=[...document.querySelectorAll('.player')];
+  players.forEach(player=>{
+    const vid=player.querySelector('video'), btn=player.querySelector('.play');
+    btn.addEventListener('click',()=>{ vid.preload='auto'; vid.play(); });
+    vid.addEventListener('play',()=>{ player.classList.add('playing'); players.forEach(o=>{ if(o!==player) o.querySelector('video').pause(); }); });
+    vid.addEventListener('pause',()=>{ if(vid.currentTime===0) player.classList.remove('playing'); });
+  });
 
   // Form -> WhatsApp
   document.getElementById('waForm').addEventListener('submit',ev=>{
